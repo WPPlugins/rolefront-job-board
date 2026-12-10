@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rolefront-job-board/job-board",
+	"version": "1.0.0",
+	"title": "Rolefront Job Board",
+	"category": "widgets",
+	"icon": "businessman",
+	"description": "Display live open roles and an inline resume application modal powered by Rolefront.",
+	"keywords": [ "jobs", "careers", "hiring", "job board", "rolefront" ],
+	"textdomain": "rolefront-job-board",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"attributes": {
+		"shopId": {
+			"type": "string",
+			"default": ""
+		},
+		"heading": {
+			"type": "string",
+			"default": ""
+		},
+		"accentColor": {
+			"type": "string",
+			"default": ""
+		},
+		"showSearch": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"editorScript": "rolefront-job-board-block-editor",
+	"editorStyle": "rolefront-job-board-block-editor-style",
+	"render": "file:./render.php"
+}

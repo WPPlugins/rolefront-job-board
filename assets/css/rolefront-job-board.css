@@ -1,0 +1,418 @@
+.rolefront-jb-board {
+	--rfjb-accent: #111827;
+	--rfjb-accent-text: #ffffff;
+	--rfjb-card-bg: #ffffff;
+	--rfjb-card-hover: #f9fafb;
+	--rfjb-border: rgba(17, 24, 39, 0.12);
+	--rfjb-muted: #4b5563;
+	--rfjb-radius: 10px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.rolefront-jb-board *,
+.rolefront-jb-dialog * {
+	box-sizing: border-box;
+}
+
+.rolefront-jb-heading {
+	margin: 0 0 18px;
+	font-size: 1.5rem;
+	line-height: 1.25;
+}
+
+.rolefront-jb-status {
+	margin: 0;
+	padding: 20px 0;
+	color: var(--rfjb-muted);
+	font-size: 0.95rem;
+}
+
+.rolefront-jb-status--error {
+	color: #b91c1c;
+}
+
+.rolefront-jb-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.rolefront-jb-search {
+	flex: 1 1 240px;
+	padding: 10px 14px;
+	border: 1px solid var(--rfjb-border);
+	border-radius: 8px;
+	font: inherit;
+	font-size: 0.95rem;
+	background: #ffffff;
+	color: #111827;
+}
+
+.rolefront-jb-remote-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 0.9rem;
+	cursor: pointer;
+	user-select: none;
+}
+
+.rolefront-jb-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.rolefront-jb-card {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 18px 20px;
+	border: 1px solid var(--rfjb-border);
+	border-radius: var(--rfjb-radius);
+	background: var(--rfjb-card-bg);
+	transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.rolefront-jb-card:hover {
+	background: var(--rfjb-card-hover);
+	border-color: rgba(17, 24, 39, 0.24);
+}
+
+.rolefront-jb-card-main {
+	min-width: 0;
+}
+
+.rolefront-jb-card-title {
+	margin: 0 0 6px;
+	font-size: 1.08rem;
+	line-height: 1.35;
+	color: #111827;
+}
+
+.rolefront-jb-card-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	font-size: 0.9rem;
+	color: var(--rfjb-muted);
+}
+
+.rolefront-jb-salary-badge {
+	display: inline-block;
+	padding: 2px 9px;
+	border-radius: 999px;
+	background: #f3f4f6;
+	color: #111827;
+	font-size: 0.84rem;
+	font-weight: 500;
+}
+
+.rolefront-jb-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 10px 18px;
+	border: 0;
+	border-radius: 8px;
+	background: var(--rfjb-accent);
+	color: var(--rfjb-accent-text);
+	font: inherit;
+	font-size: 0.92rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: opacity 0.15s ease;
+}
+
+.rolefront-jb-btn:hover {
+	opacity: 0.9;
+}
+
+.rolefront-jb-btn:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.rolefront-jb-notice {
+	padding: 14px 16px;
+	border-left: 3px solid #dba617;
+	background: #fcf9e8;
+	color: #1d2327;
+	border-radius: 4px;
+}
+
+/* Native accessible modal dialog */
+dialog.rolefront-jb-dialog {
+	--rfjb-accent: #111827;
+	--rfjb-accent-text: #ffffff;
+	width: min(720px, calc(100vw - 24px));
+	max-height: calc(100dvh - 32px);
+	padding: 0;
+	border: 1px solid rgba(17, 24, 39, 0.14);
+	border-radius: 14px;
+	background: #ffffff;
+	color: #111827;
+	box-shadow: 0 24px 64px rgba(0, 0, 0, 0.22);
+	overflow: auto;
+}
+
+dialog.rolefront-jb-dialog:modal {
+	overscroll-behavior: contain;
+}
+
+dialog.rolefront-jb-dialog::backdrop {
+	background: rgba(17, 24, 39, 0.55);
+	backdrop-filter: blur(2px);
+	overflow: hidden;
+	overscroll-behavior: contain;
+}
+
+.rolefront-jb-dialog-header {
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 20px 24px;
+	border-bottom: 1px solid rgba(17, 24, 39, 0.1);
+	background: #ffffff;
+}
+
+.rolefront-jb-dialog-brand {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	min-width: 0;
+}
+
+.rolefront-jb-dialog-logo {
+	width: 44px;
+	height: 44px;
+	object-fit: contain;
+	border-radius: 8px;
+	border: 1px solid rgba(17, 24, 39, 0.1);
+	flex-shrink: 0;
+}
+
+.rolefront-jb-dialog-title {
+	margin: 0;
+	font-size: 1.35rem;
+	line-height: 1.25;
+}
+
+.rolefront-jb-dialog-company {
+	margin: 4px 0 0;
+	font-size: 0.92rem;
+	color: #4b5563;
+}
+
+.rolefront-jb-dialog-close {
+	flex-shrink: 0;
+	width: 36px;
+	height: 36px;
+	border: 1px solid rgba(17, 24, 39, 0.14);
+	border-radius: 8px;
+	background: #ffffff;
+	color: #111827;
+	font-size: 1.4rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.rolefront-jb-dialog-close:hover {
+	background: #f3f4f6;
+}
+
+.rolefront-jb-dialog-body {
+	padding: 20px 24px 28px;
+}
+
+.rolefront-jb-meta-list {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+	list-style: none;
+	margin: 0 0 18px;
+	padding: 0;
+	font-size: 0.9rem;
+	color: #4b5563;
+}
+
+.rolefront-jb-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	list-style: none;
+	margin: 0 0 20px;
+	padding: 0;
+}
+
+.rolefront-jb-chips li {
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: #f3f4f6;
+	color: #1f2937;
+	font-size: 0.82rem;
+}
+
+.rolefront-jb-section {
+	margin-bottom: 20px;
+}
+
+.rolefront-jb-section h3,
+.rolefront-jb-apply h3 {
+	margin: 0 0 10px;
+	font-size: 1.05rem;
+	line-height: 1.3;
+}
+
+.rolefront-jb-richtext {
+	font-size: 0.95rem;
+	line-height: 1.6;
+	color: #1f2937;
+}
+
+.rolefront-jb-richtext p {
+	margin: 0 0 10px;
+}
+
+.rolefront-jb-richtext ul,
+.rolefront-jb-richtext ol {
+	margin: 0 0 12px;
+	padding-left: 20px;
+}
+
+.rolefront-jb-apply {
+	margin-top: 24px;
+	padding-top: 22px;
+	border-top: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+.rolefront-jb-form {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.rolefront-jb-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.rolefront-jb-field--full {
+	grid-column: 1 / -1;
+}
+
+.rolefront-jb-field label,
+.rolefront-jb-fieldset legend {
+	font-size: 0.88rem;
+	font-weight: 600;
+	color: #1f2937;
+}
+
+.rolefront-jb-fieldset {
+	border: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.rolefront-jb-radios {
+	display: flex;
+	gap: 18px;
+	margin-top: 4px;
+}
+
+.rolefront-jb-radios label {
+	font-weight: 400;
+	cursor: pointer;
+}
+
+.rolefront-jb-field input[type="text"],
+.rolefront-jb-field input[type="email"],
+.rolefront-jb-field input[type="file"],
+.rolefront-jb-field select,
+.rolefront-jb-field textarea {
+	width: 100%;
+	padding: 9px 12px;
+	border: 1px solid rgba(17, 24, 39, 0.2);
+	border-radius: 8px;
+	background: #ffffff;
+	color: #111827;
+	font: inherit;
+	font-size: 0.92rem;
+}
+
+.rolefront-jb-other-input {
+	margin-top: 6px;
+}
+
+.rolefront-jb-honeypot {
+	position: absolute;
+	left: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.rolefront-jb-actions {
+	grid-column: 1 / -1;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 10px;
+	margin-top: 4px;
+}
+
+.rolefront-jb-error {
+	margin: 0;
+	color: #b91c1c;
+	font-size: 0.9rem;
+}
+
+.rolefront-jb-success {
+	padding: 14px 16px;
+	border-radius: 8px;
+	background: #ecfdf5;
+	border: 1px solid #a7f3d0;
+	color: #065f46;
+	font-weight: 500;
+}
+
+.rolefront-jb-platform-link {
+	margin: 20px 0 0;
+	font-size: 0.85rem;
+	color: #6b7280;
+}
+
+@media (max-width: 640px) {
+	.rolefront-jb-card {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.rolefront-jb-card-cta {
+		width: 100%;
+	}
+
+	.rolefront-jb-form {
+		grid-template-columns: 1fr;
+	}
+
+	.rolefront-jb-dialog-header,
+	.rolefront-jb-dialog-body {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+}
